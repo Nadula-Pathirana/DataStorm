@@ -1,0 +1,47 @@
+[
+  {
+    "timestamp": "2026-05-31T10:36:55.356488",
+    "dataset": "transactions",
+    "status": "SUCCESS",
+    "rows": 2376389,
+    "columns": 7,
+    "file_size_mb": 161.321,
+    "error": null
+  },
+  {
+    "timestamp": "2026-05-31T10:36:55.379341",
+    "dataset": "outlets",
+    "status": "SUCCESS",
+    "rows": 20000,
+    "columns": 4,
+    "file_size_mb": 0.484,
+    "error": null
+  },
+  {
+    "timestamp": "2026-05-31T10:36:55.390127",
+    "dataset": "coordinates",
+    "status": "SUCCESS",
+    "rows": 20000,
+    "columns": 3,
+    "file_size_mb": 0.549,
+    "error": null
+  },
+  {
+    "timestamp": "2026-05-31T10:36:55.392213",
+    "dataset": "seasonality",
+    "status": "SUCCESS",
+    "rows": 360,
+    "columns": 4,
+    "file_size_mb": 0.009,
+    "error": null
+  },
+  {
+    "timestamp": "2026-05-31T10:36:55.393899",
+    "dataset": "holidays",
+    "status": "SUCCESS",
+    "rows": 349,
+    "columns": 3,
+    "file_size_mb": 0.019,
+    "error": null
+  }
+]

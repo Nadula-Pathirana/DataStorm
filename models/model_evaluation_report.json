@@ -1,0 +1,19 @@
+{
+    "best_model": "ridge",
+    "cv_results": {
+        "xgb": {
+            "MAE_mean": 0.36043965796311944,
+            "MAE_std": 0.012005660069454874
+        },
+        "rf": {
+            "MAE_mean": 0.352554117578333,
+            "MAE_std": 0.0158674014681752
+        },
+        "ridge": {
+            "MAE_mean": 0.33961101008327715,
+            "MAE_std": 0.009952101543850882
+        }
+    },
+    "target": "proxy_target",
+    "evaluation": "5-Fold Cross Validation (MAE)"
+}

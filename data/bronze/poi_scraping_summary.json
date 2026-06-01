@@ -1,0 +1,43 @@
+{
+  "total_pois": 31916,
+  "by_type": {
+    "place_of_worship": 7247,
+    "school": 4396,
+    "restaurant": 2922,
+    "bus_stop": 2785,
+    "hotel": 2571,
+    "bank": 1913,
+    "guest_house": 1485,
+    "government": 1165,
+    "supermarket": 1029,
+    "convenience": 901,
+    "fuel": 832,
+    "hospital": 783,
+    "atm": 477,
+    "park": 452,
+    "fast_food": 446,
+    "pharmacy": 435,
+    "bus_station": 372,
+    "clinic": 323,
+    "station": 319,
+    "kindergarten": 291,
+    "marketplace": 268,
+    "college": 241,
+    "doctors": 131,
+    "university": 130,
+    "market": 2
+  },
+  "by_province": {
+    "Western": 11212,
+    "Central": 5580,
+    "Southern": 4990,
+    "Eastern": 3039,
+    "NorthCentral": 2509,
+    "Northern": 2103,
+    "North-Western": 1315,
+    "Uva": 1102,
+    "Sabaragamuwa": 66
+  },
+  "timestamp": "2026-05-31T15:08:02.964447",
+  "spatial_features": true
+}

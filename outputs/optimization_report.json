@@ -1,0 +1,74 @@
+{
+  "total_budget_lkr": 5000000,
+  "total_allocated_lkr": 4940500,
+  "underspend_lkr": 59500,
+  "outlets_considered": 9000,
+  "outlets_funded": 4252,
+  "outlets_unfunded": 4748,
+  "total_projected_inc_volume": 42530.9537,
+  "budget_efficiency_vol_per_lkr": 0.00860863,
+  "solver_used": "closed_form_water_fill",
+  "by_distributor": {
+    "DIST_W_01": {
+      "total_spend_lkr": 1624900,
+      "outlet_count": 1407,
+      "avg_spend": 1154.87,
+      "total_inc_volume": 13850.7995
+    },
+    "DIST_W_02": {
+      "total_spend_lkr": 1653100,
+      "outlet_count": 1424,
+      "avg_spend": 1160.88,
+      "total_inc_volume": 14356.5461
+    },
+    "DIST_W_03": {
+      "total_spend_lkr": 1662500,
+      "outlet_count": 1421,
+      "avg_spend": 1169.95,
+      "total_inc_volume": 14323.6081
+    }
+  },
+  "by_outlet_type": {
+    "Bakery": {
+      "total_spend_lkr": 564400,
+      "outlet_count": 490
+    },
+    "Bakry": {
+      "total_spend_lkr": 100000,
+      "outlet_count": 92
+    },
+    "Eatery": {
+      "total_spend_lkr": 567900,
+      "outlet_count": 483
+    },
+    "Grocery": {
+      "total_spend_lkr": 636900,
+      "outlet_count": 555
+    },
+    "Grocry": {
+      "total_spend_lkr": 97000,
+      "outlet_count": 84
+    },
+    "Hotel": {
+      "total_spend_lkr": 888900,
+      "outlet_count": 760
+    },
+    "Kiosk": {
+      "total_spend_lkr": 622000,
+      "outlet_count": 554
+    },
+    "Pharmacy": {
+      "total_spend_lkr": 784400,
+      "outlet_count": 648
+    },
+    "SMMT": {
+      "total_spend_lkr": 679000,
+      "outlet_count": 586
+    }
+  },
+  "sensitivity_analysis": {
+    "2500000": 23179.929,
+    "5000000": 42512.8898,
+    "7500000": 47099.2106
+  }
+}

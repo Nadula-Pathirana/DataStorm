@@ -1,0 +1,6 @@
+{
+  "rows": 20000,
+  "columns": 13,
+  "target": "proxy_target",
+  "feature_count": 13
+}

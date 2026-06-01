@@ -1,0 +1,17 @@
+{
+  "transactions": {
+    "duplicates_removed": 32240,
+    "volume_imputed": 0,
+    "bill_imputed": 0,
+    "capped_outlets": 20378,
+    "price_anomalies": 6456
+  },
+  "outlets": {
+    "cooler_imputed": 0
+  },
+  "coordinates": {
+    "out_of_range": 240,
+    "zero_coords": 40
+  },
+  "master_rows": 2344149
+}
